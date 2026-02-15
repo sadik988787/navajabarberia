@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navaja Barbería - Style. Precision. Confidence.</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h2>NAVAJA</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#booking">Book</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Banner -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Navaja Barbería</h1>
+            <p>Style. Precision. Confidence.</p>
+            <div class="hero-buttons">
+                <a href="#services" class="btn btn-primary">View Services</a>
+                <a href="#booking" class="btn btn-secondary">Book Appointment</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <h2>About Our Salon</h2>
+                <p>At Navaja Barbería, we blend traditional barbering techniques with modern style to create the perfect look for every client. Our expert barbers are passionate about their craft and dedicated to providing personalized service that makes every visit exceptional.</p>
+                <p>With years of experience and a commitment to excellence, we offer a welcoming environment where quality meets comfort.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Preview -->
+    <section class="gallery">
+        <div class="container">
+            <h2>Our Work</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Barber cutting hair">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1599351431202-1e0f013789ae?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Beard trimming">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1577441387241-0e7db4d24a23?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Salon interior">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1605462863863-10d7a83adccc?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Hairstyle showcase">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1626785774573-4b79931b3e6f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Hair styling">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1560066984-138dadb4c5d6?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Scissor work">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1598216909878-ea3e3c79cbd3?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Razor shaving">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1626804475297-41608ea09aeb?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Modern haircut">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Classic Haircut</h3>
+                    <p>Precision cuts for every style</p>
+                    <span class="price">$25</span>
+                </div>
+                <div class="service-card">
+                    <h3>Fade & Taper</h3>
+                    <p>Clean, sharp finishes</p>
+                    <span class="price">$30</span>
+                </div>
+                <div class="service-card">
+                    <h3>Beard Trim & Shape</h3>
+                    <p>Expert grooming & shaping</p>
+                    <span class="price">$20</span>
+                </div>
+                <div class="service-card">
+                    <h3>Hair Styling</h3>
+                    <p>Trendy or classic styles</p>
+                    <span class="price">$15</span>
+                </div>
+                <div class="service-card">
+                    <h3>Kids Haircut</h3>
+                    <p>Gentle and stylish for young clients</p>
+                    <span class="price">$20</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Book Appointment Section -->
+    <section id="booking" class="booking">
+        <div class="container">
+            <h2>Book Appointment</h2>
+            <form id="booking-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="service">Service</label>
+                    <select id="service" name="service" required>
+                        <option value="">Select a service</option>
+                        <option value="classic-haircut">Classic Haircut - $25</option>
+                        <option value="fade-taper">Fade & Taper - $30</option>
+                        <option value="beard-trim">Beard Trim & Shape - $20</option>
+                        <option value="hair-styling">Hair Styling - $15</option>
+                        <option value="kids-cut">Kids Haircut - $20</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="date">Preferred Date</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+                <div class="form-group">
+                    <label for="time">Preferred Time</label>
+                    <input type="time" id="time" name="time" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Confirm Booking</button>
+            </form>
+            
+            <div class="whatsapp-booking">
+                <a href="https://wa.me/1234567890" target="_blank" class="btn btn-whatsapp">
+                    Book via WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact + Map Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h2>Contact Us</h2>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <h3>Address</h3>
+                            <p>123 Main Street<br>Barber District<br>City, State 12345</p>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <h3>Phone</h3>
+                            <p>(555) 123-4567</p>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <h3>Hours</h3>
+                            <p>Monday-Friday: 9am-8pm<br>Saturday: 8am-7pm<br>Sunday: 10am-4pm</p>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <h3>Email</h3>
+                            <p>info@navajabarberia.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <h3>Follow Us</h3>
+                        <div class="social-icons">
+                            <a href="#" target="_blank">Facebook</a>
+                            <a href="#" target="_blank">Instagram</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3024.1234567890123!2d-74.0059413!3d40.7127753!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDQyJzQ2LjAiTiA3NMKwMDAnMjEuNCJX!5e0!3m2!1sen!2sus!4v1234567890123" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Navaja Barbería. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
